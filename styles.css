@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px;
+   background-color: lightgrey;
+}
+
+footer{
+   display: flex;
+   align-items: center;
+   padding: 10px;
+   background-color: lightgrey;
+}
+footer p{
+margin-right: 10px;}
+nav a{
+    margin-right: 10px;
+}
+/*.headerandhome{
+  height: 500px;
+  background-image: url("homepage-img.jpg");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  margin: 0%;
+  padding: 0;
+}*/
+.buttons{
+display: flex;
+justify-content: center;
+}
+button{
+    margin: 10px
+}
+.headerandhome img{
+height: 100%;
+width: 100%;}
+
+h2{
+    padding: 10px;
+}
+
+.intro{
+     display: flex;
+    align-items: flex-start;
+     padding: 10px;
+     width:1000px;
+}
+.intro img{
+    height: 250px;
+    width: auto;
+    margin-left: 20px;
+}
+.intro article{
+    margin-left: 10px;
+}
